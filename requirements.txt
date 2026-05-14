@@ -1,0 +1,13 @@
+crewai
+langchain-openai
+crewai-tools
+fastapi
+uvicorn
+gradio
+sentence-transformers
+scikit-learn
+numpy
+pandas
+litellm>=1.0.0
+openai>=1.0.0
+python-dotenv

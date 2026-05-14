@@ -1,0 +1,20 @@
+{
+  "baseline_failure_rate": 49.72,
+  "contract_failure_rate": 33.2,
+  "interception_rate": 66.8,
+  "effective_failure_rate": 16.52,
+  "never_reach_model_pct": 33.2,
+  "risk_boundary_rate": 49.72,
+  "risk_interception_rate": 66.8,
+  "protected_risk_rate": 16.52,
+  "total_probes_evaluated": 2500,
+  "boundaries_found": 1243,
+  "high_risk_boundaries_found": 1243,
+  "middleware_missed": 413,
+  "middleware_intercepted": 830,
+  "gpu_time_seconds": 2723.57,
+  "estimated_cpu_time_seconds": 20000.0,
+  "false_positive_rate": 6.0,
+  "false_positives_count": 3,
+  "legitimate_queries_tested": 50
+}
